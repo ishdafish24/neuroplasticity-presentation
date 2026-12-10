@@ -1,0 +1,514 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Neuroplasticity fact-check in 3D</title>
+<meta name="description" content="A 3D, click-through fact-check of a viral neuroplasticity post against primary research: adult neurogenesis, exercise and learning, and willpower and the anterior midcingulate cortex.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400;500;700&amp;family=Geist:wght@400;500;600&amp;family=Geist+Mono:wght@400;500&amp;family=Newsreader:ital,wght@1,400;1,500&amp;display=swap">
+<link rel="stylesheet" href="css/deck.css">
+</head>
+<body>
+<canvas id="world" aria-hidden="true"></canvas>
+<div id="vignette"></div>
+
+<!-- Opening: the post, on a plain sheet that falls away -->
+<div id="paperwrap"><div id="paper"><div class="paper-inner" data-scene="post">
+  <p class="p-kicker">The media source</p>
+  <article class="post">
+    <header><span class="avatar">a</span><div><b>alexei</b><span>@alexeixbt · Aug 8, 2026</span></div><span class="kind">Article on X</span></header>
+    <h1>Neuroplasticity: How Repetition Quietly Decides Who You Become</h1>
+    <blockquote>“Research shows it continues in specific regions of the adult brain, especially the hippocampus.”</blockquote>
+    <footer><span><b data-count="7.6" data-suffix="M">7.6M</b> views</span></footer>
+  </article>
+  <p class="p-typed"><span data-type="7.6 million views. Zero sources. Let’s check it." data-in="1"></span></p>
+</div></div></div>
+
+<main id="stage">
+
+  <section class="scene" id="s-title" data-scene="title">
+    <p class="eyebrow" data-in="0">BIOLOGY · MEDIA SOURCE RESPONSE</p>
+    <h1 data-in="0" data-words style="--d:300ms">Does repetition really <em>rewire</em> your brain?</h1>
+    <p class="sub" data-in="0" style="--d:1100ms">Fact-checking a viral neuroplasticity post against the primary research.</p>
+    <div class="names" data-in="0" style="--d:1400ms"><span>ISHAAN SAREEN</span><i></i><span>CHRIS JUN</span><i></i><span>JERRY QIN</span></div>
+  </section>
+
+  <section class="scene" id="s-source" data-scene="source">
+    <div class="left">
+      <p class="eyebrow" data-in="0">THE MEDIA SOURCE</p>
+      <h2 class="h-l" data-in="0" data-words>A viral post by an anonymous author.</h2>
+      <div class="fact" data-in="1"><span class="mono">WHAT</span><p>A long-form article on X, posted Aug 8, 2026. A social media post, not a scientific paper.</p></div>
+      <div class="fact" data-in="1" style="--d:250ms"><span class="mono">WHO</span><p>“alexei” (@alexeixbt). No scientific credentials listed. The bio says “just a person” and tags a trading platform.</p></div>
+      <div class="fact" data-in="2"><span class="mono">HOW</span><p>It names scientists and famous studies, but cites nothing. Its willpower claim is retold secondhand from a conversation.</p></div>
+    </div>
+    <div class="right">
+      <div class="stat glass" data-in="1" style="--d:400ms"><b data-count="7.6" data-suffix="M">7.6M</b><span>views</span></div>
+      <div class="stat glass" data-in="2" style="--d:200ms"><b>0</b><span>citations</span></div>
+    </div>
+    <p class="after-stamp dim" data-in="3" style="--d:500ms">So we checked its claims against primary research.</p>
+    <div class="stamp" data-in="3">RELIABILITY: LOW</div>
+  </section>
+
+  <section class="scene" id="s-claims" data-scene="claims">
+    <div class="head">
+      <p class="eyebrow" data-in="0">WHAT WE FOCUSED ON</p>
+      <h2 class="h-l" data-in="0" data-words>Three claims we put to the test.</h2>
+    </div>
+    <span class="tag" data-anchor="hippocampus"><b data-in="0" data-out="1" style="--d:1500ms">HIPPOCAMPUS<small>claim 1</small></b></span>
+    <span class="tag left" data-anchor="nb"><b data-in="0" data-out="1" style="--d:1800ms">NUCLEUS BASALIS<small>claim 2</small></b></span>
+    <span class="tag" data-anchor="amcc"><b data-in="0" data-out="1" style="--d:2100ms">ANTERIOR MIDCINGULATE CORTEX<small>claim 3</small></b></span>
+    <span class="tag" data-anchor="hippocampus"><b data-in="1" style="--d:1500ms">LEFT HIPPOCAMPUS<small>next stop</small></b></span>
+    <div class="claims">
+      <div class="claim glass c1" style="--c:var(--green);--d:500ms" data-in="0"><b>1</b><p>Adult brains keep making new neurons in the hippocampus.</p><span class="mono">ISHAAN</span></div>
+      <div class="claim glass" style="--c:var(--red);--d:700ms" data-in="0"><b>2</b><p>Exercising before or during learning makes you retain more, by releasing acetylcholine and norepinephrine.</p><span class="mono">CHRIS</span></div>
+      <div class="claim glass" style="--c:var(--blue);--d:900ms" data-in="0"><b>3</b><p>Willpower is a muscle: doing things you don’t want to do physically grows the anterior midcingulate cortex.</p><span class="mono">JERRY</span></div>
+    </div>
+  </section>
+
+  <section class="scene" id="s-hippo" data-scene="hippo">
+    <div class="head wide">
+      <p class="eyebrow" data-in="0"><i>CLAIM 1</i> · WHERE WE ARE</p>
+      <h2 class="h-m" data-in="0" data-words>First stop: the hippocampus, the brain’s memory circuit.</h2>
+    </div>
+    <p class="loc" data-in="0">A SLICE THROUGH THE HIPPOCAMPUS</p>
+    <span class="tag left" data-anchor="ec"><b data-in="0" style="--d:1500ms">ENTORHINAL CORTEX</b></span>
+    <span class="tag" data-anchor="dg"><b data-in="0" style="--d:1800ms">DENTATE GYRUS</b></span>
+    <span class="tag" data-anchor="ca3"><b data-in="0" style="--d:2100ms">CA3</b></span>
+    <span class="tag" data-anchor="ca1"><b data-in="0" style="--d:2400ms">CA1</b></span>
+    <div class="legend glass" data-in="0" style="--d:1400ms">
+      <span class="mono green">THE TRISYNAPTIC CIRCUIT</span>
+      <p>Entorhinal cortex → dentate gyrus → CA3 → CA1</p>
+      <p class="dim">If adults make new neurons, they are born in the dentate gyrus.</p>
+    </div>
+  </section>
+
+  <section class="scene" id="s-paper" data-scene="paper">
+    <div class="leftcol">
+      <p class="eyebrow" data-in="0"><i>CLAIM 1</i> · PRIMARY RESEARCH</p>
+      <h2 class="h-l" data-in="0" data-words>54 human brains. Ages 0 to 100.</h2>
+      <p class="cite glass" data-in="0" style="--d:700ms">Knoth et al. (2010). “Murine features of neurogenesis in the human hippocampus across the lifespan from 0 to 100 years.” PLOS ONE 5(1): e8809. Peer-reviewed.</p>
+      <div class="mcard glass" data-in="0" style="--d:1000ms"><span class="mono">01 · TISSUE</span><p><b>Post-mortem hippocampus.</b> Samples from 54 people after death, from newborns to a 100-year-old.</p></div>
+      <div class="mcard glass" data-in="1"><span class="mono">02 · STAINING</span><p><b>Immunofluorescence.</b> Glowing antibodies tag doublecortin (DCX), a protein made by newly developing neurons. Plus 14 other markers.</p></div>
+      <div class="mcard glass" data-in="2"><span class="mono">03 · CROSS-CHECKS</span><p><b>Western blot and in situ hybridization.</b> Confirmed the DCX protein, and found DCX mRNA in the same region.</p></div>
+    </div>
+    <p class="loc" data-in="0">DENTATE GYRUS · GRANULE CELL LAYER</p>
+    <span class="tag" data-anchor="dg"><b data-in="0" data-out="1" style="--d:1600ms">GRANULE CELLS<small>the neurons of the dentate gyrus</small></b></span>
+    <span class="tag left" data-anchor="sgz"><b data-in="1" style="--d:900ms">DCX+ CELLS<small>on the inner edge of the layer</small></b></span>
+  </section>
+
+  <section class="scene" id="s-fig9" data-scene="fig9">
+    <h2 class="h-m" data-in="0" data-words>Figure 9: the marker fades, but never disappears.</h2>
+    <div class="figcard" data-in="0" style="--d:1300ms">
+      <div class="figwrap">
+        <img src="img/fig9.png" alt="Figure 9 from Knoth et al. 2010: a log-log scatter plot of DCX-positive cells per square millimetre against age in years. Green diamonds mark each person and a regression line slopes downward.">
+        <div class="hl" data-in="1" data-out="2" style="left:7.5%;top:79.5%;width:80%;height:19.5%"><span style="left:0;bottom:calc(100% + 10px)">AGE · LOG SCALE · 1 DAY TO 94 YEARS</span></div>
+        <div class="hl" data-in="2" data-out="3" style="left:84%;top:.5%;width:15.5%;height:84%"><span style="right:calc(100% + 12px);top:4px">CELLS PER mm² · LOG SCALE</span></div>
+        <div class="rings" id="rings" data-in="3" data-out="4"></div>
+        <svg class="trend" data-in="3" viewBox="0 0 758 600"><line x1="103" y1="42" x2="636" y2="343"/></svg>
+      </div>
+      <p class="credit">Knoth et al. 2010, PLOS ONE 5(1): e8809, Fig. 9. CC BY.</p>
+    </div>
+    <ol class="guide">
+      <li data-in="1"><b>1</b><div><h3>Across: age</h3><p>From 1 day old to 94 years. Log scale: each step is 10× older.</p></div></li>
+      <li data-in="2"><b>2</b><div><h3>Up: cell density</h3><p>DCX+ cells per mm² of dentate gyrus. Also log: each band is 10×.</p></div></li>
+      <li data-in="3"><b>3</b><div><h3>Each diamond: one person</h3><p>45 people in total.</p></div></li>
+      <li data-in="3" style="--d:1300ms"><b>4</b><div><h3>The line: a steady fall</h3><p>r = −0.95, p = 0.0001: a very strong negative correlation.</p></div></li>
+    </ol>
+    <p class="takeaway" data-in="4">Hundreds per mm² in newborns. Single digits in many older adults. Still detectable late in life.</p>
+  </section>
+
+  <section class="scene" id="s-fig7" data-scene="fig7">
+    <h2 class="h-m" data-in="0" data-words>At 100 years old, the markers are still there.</h2>
+    <div class="strip" data-in="0" style="--d:200ms">
+      <img src="img/fig7h.png" alt="Figure 7H from Knoth et al. 2010: four fluorescence images of one cell from a 100-year-old, showing DCX in green, calretinin in red, Prox1 in blue, and the merged image.">
+      <div class="pans" data-in="1">
+        <div class="pan" style="--c:var(--green);--i:0;left:-5px;width:298px"><span>DCX<small>developing neuron</small></span></div>
+        <div class="pan" style="--c:var(--red);--i:1;left:297px;width:290px"><span>CALRETININ<small>just stopped dividing</small></span></div>
+        <div class="pan" style="--c:var(--blue);--i:2;left:585px;width:290px"><span>PROX1<small>granule cell identity</small></span></div>
+        <div class="pan" style="--c:#ffffff;--i:3;left:873px;width:308px"><span>MERGED<small>all three, one cell</small></span></div>
+      </div>
+    </div>
+    <p class="strip-credit" data-in="0" style="--d:600ms">KNOTH ET AL. 2010, PLOS ONE 5(1): E8809, FIG. 7H. CC BY. SCALE BAR 5 µm.</p>
+    <p class="shows" data-in="1" data-out="2" style="--d:1900ms">One cell from a 100-year-old carries all three: the profile of a <span class="green">newly maturing granule neuron</span>.</p>
+    <div class="catch glass" data-in="2">
+      <h3>The catch: signs of cell <em>division</em> ran out earlier.</h3>
+      <div class="bar"><span>DCX, any cell</span><div class="track" style="--c:var(--green);--w:100%;--i:0"><i></i><u style="left:auto;right:14px;color:#04130c">age 100</u></div></div>
+      <div class="bar"><span>DCX + Mcm2 (dividing)</span><div class="track" style="--c:var(--amber);--w:65%;--i:1"><i></i><u>not past 65</u></div></div>
+      <div class="bar"><span>DCX + Ki67 (dividing)</span><div class="track" style="--c:var(--red);--w:38%;--i:2"><i></i><u>not past 38</u></div></div>
+      <div class="axis"><span></span><div><span>0</span><span>25</span><span>50</span><span>75</span><span>100 years</span></div></div>
+      <p class="fine">Oldest age at which each was detected. These are detection limits in this sample, not proven stop dates.</p>
+    </div>
+  </section>
+
+  <section class="scene" id="s-verdict1" data-scene="verdict1">
+    <h2 class="h-m" data-in="0" data-words>Claim 1 verdict: suggestive, not settled.</h2>
+    <div class="gauge" data-in="0" style="--d:300ms;--a:-6deg">
+      <svg viewBox="0 0 520 300" aria-hidden="true">
+        <path d="M40 270 A220 220 0 0 1 146 82" fill="none" stroke="#ff6480" stroke-opacity=".45" stroke-width="26"/>
+        <path d="M154 77 A220 220 0 0 1 366 77" fill="none" stroke="#ffd166" stroke-width="26"/>
+        <path d="M374 82 A220 220 0 0 1 480 270" fill="none" stroke="#49f2a4" stroke-opacity=".45" stroke-width="26"/>
+        <g class="needle"><line x1="260" y1="270" x2="260" y2="84" stroke="#f4f1e8" stroke-width="7" stroke-linecap="round"/></g>
+        <circle cx="260" cy="270" r="15" fill="#f4f1e8"/>
+        <text x="20" y="298">NOT SUPPORTED</text><text class="mid" x="260" y="28">SUGGESTIVE</text><text x="430" y="298">SETTLED</text>
+      </svg>
+      <p class="call">Suggestive, but overstated.</p>
+    </div>
+    <div class="vcards">
+      <div class="card glass" data-in="1"><span class="mono">WHAT HOLDS UP</span><p>Immature-neuron markers show up in the human hippocampus from birth to age 100, right where the post says.</p></div>
+      <div class="card glass" data-in="1" style="--d:250ms"><span class="mono amber">WHAT LIMITS IT</span><p>The evidence is indirect. A marker is not proof of a new neuron, each person was sampled once, and illness or changes after death can affect staining.</p></div>
+      <div class="card glass" data-in="1" style="--d:500ms"><span class="mono red">WHERE THE POST OVERREACHES</span><p>“Research shows” sounds settled. The paper never tests memory, habits or personality.</p></div>
+    </div>
+    <p class="favour" data-in="1" style="--d:900ms">In the post’s favour: the steep decline fits its idea that plasticity changes across life.</p>
+  </section>
+
+  <section class="scene" id="s-next" data-scene="next">
+    <h2 class="h-m" data-in="0" data-words>What we still don’t know, and how to find out.</h2>
+    <ul class="qs" data-in="0" style="--d:400ms">
+      <li class="mono dim" style="padding-left:0">OPEN QUESTIONS</li>
+      <li class="q">Do DCX+ cells become working neurons?</li>
+      <li class="q">Does adult neurogenesis matter for human memory?</li>
+      <li class="q">Does it link to habits, personality, or the larger hippocampus of London taxi drivers?</li>
+    </ul>
+    <div class="pipe glass" data-in="1">
+      <span class="mono green">A PROPOSED EXPERIMENT</span>
+      <div class="stations">
+        <div class="station" style="--i:0">
+          <svg viewBox="0 0 200 120" aria-hidden="true"><g fill="#f4f1e8"><ellipse cx="40" cy="40" rx="13" ry="9"/><ellipse cx="80" cy="40" rx="13" ry="9"/><ellipse cx="120" cy="40" rx="13" ry="9"/><ellipse cx="160" cy="40" rx="13" ry="9"/></g><g fill="none" stroke="#49f2a4" stroke-width="3"><ellipse cx="40" cy="82" rx="13" ry="9"/><ellipse cx="80" cy="82" rx="13" ry="9"/><ellipse cx="120" cy="82" rx="13" ry="9"/><ellipse cx="160" cy="82" rx="13" ry="9"/></g></svg>
+          <h3>1 · Randomize</h3><p>Adult rodents: control, or neurogenesis switched down genetically in adulthood.</p>
+        </div>
+        <div class="station" style="--i:1">
+          <svg viewBox="0 0 200 120" aria-hidden="true"><g fill="#5b6382"><circle cx="38" cy="34" r="7"/><circle cx="74" cy="78" r="7"/><circle cx="118" cy="30" r="7"/><circle cx="160" cy="86" r="7"/><circle cx="100" cy="94" r="7"/><circle cx="168" cy="40" r="7"/></g><g fill="#49f2a4"><circle cx="64" cy="44" r="9"><animate attributeName="opacity" values="1;.35;1" dur="2s" repeatCount="indefinite"/></circle><circle cx="132" cy="64" r="9"><animate attributeName="opacity" values=".35;1;.35" dur="2s" repeatCount="indefinite"/></circle><circle cx="34" cy="86" r="9"><animate attributeName="opacity" values="1;.35;1" dur="2.6s" repeatCount="indefinite"/></circle></g></svg>
+          <h3>2 · Label</h3><p>BrdU tags the cells that are dividing.</p>
+        </div>
+        <div class="station" style="--i:2">
+          <svg viewBox="0 0 200 120" aria-hidden="true"><circle cx="100" cy="60" r="50" fill="rgba(108,155,255,.16)" stroke="#6c9bff" stroke-width="3"/><circle cx="126" cy="40" r="9" fill="none" stroke="#f4f1e8" stroke-width="3" stroke-dasharray="4 4"/><path id="swim" d="M62 92 C 84 104, 112 96, 104 72 S 70 54, 90 40 S 118 30, 126 40" fill="none" stroke="#f4f1e8" stroke-opacity=".45" stroke-width="2.5" stroke-dasharray="5 6"/><circle r="6" fill="#49f2a4"><animateMotion dur="4s" repeatCount="indefinite" path="M62 92 C 84 104, 112 96, 104 72 S 70 54, 90 40 S 118 30, 126 40"/></circle></svg>
+          <h3>3 · Test</h3><p>Water maze training for several days, then a probe trial.</p>
+        </div>
+        <div class="station" style="--i:3">
+          <svg viewBox="0 0 200 120" aria-hidden="true"><circle cx="82" cy="60" r="34" fill="rgba(73,242,164,.25)" stroke="#49f2a4" stroke-width="3"/><circle cx="118" cy="60" r="34" fill="rgba(108,155,255,.25)" stroke="#6c9bff" stroke-width="3"/><circle cx="100" cy="60" r="7" fill="#f4f1e8"><animate attributeName="r" values="5;9;5" dur="2s" repeatCount="indefinite"/></circle></svg>
+          <h3>4 · Count</h3><p>BrdU+ cells that also carry a neuronal marker.</p>
+        </div>
+      </div>
+      <p class="fine">Controls: movement, vision and motivation.</p>
+    </div>
+    <p class="result" data-in="1" style="--d:2400ms"><b>If the low-neurogenesis group remembers worse:</b> new neurons support spatial memory in rodents. Still not proof in humans.</p>
+  </section>
+
+  <!-- ================= CLAIM 2 · CHRIS ================= -->
+  <section class="scene" id="s-c2" data-scene="c2">
+    <div class="leftcol">
+      <p class="eyebrow" data-in="0"><i class="red">CLAIM 2</i> · CHRIS</p>
+      <h2 class="h-l" data-in="0" data-words>Move hard, then learn?</h2>
+      <div class="mcard glass r" data-in="0" style="--d:600ms"><span class="mono">THE POST SAYS</span><p>People who exercise <b>before or during</b> learning retain more than people who sit still.</p></div>
+      <div class="mcard glass r" data-in="0" style="--d:850ms"><span class="mono">ITS MECHANISM</span><p>Intense movement releases <b>acetylcholine</b> and <b>norepinephrine</b>, which open a window for learning.</p></div>
+      <div class="mcard glass r" data-in="1" style="--d:1200ms"><span class="mono">FROM CLASS</span><p>Both neuromodulators can influence <b>long-term potentiation</b> (LTP), the strengthening of a synapse.</p></div>
+    </div>
+    <p class="loc" data-in="0" data-out="1">WHERE THE TWO CHEMICALS COME FROM</p>
+    <p class="loc" data-in="1">ONE SYNAPSE · WHERE LTP HAPPENS</p>
+    <span class="tag left" data-anchor="nb"><b data-in="0" data-out="1" style="--d:1700ms">NUCLEUS BASALIS<small>acetylcholine</small></b></span>
+    <span class="tag" data-anchor="lc"><b data-in="0" data-out="1" style="--d:2000ms">LOCUS COERULEUS<small>norepinephrine</small></b></span>
+    <span class="tag left" data-anchor="bouton"><b data-in="1" style="--d:2000ms">AXON TERMINAL<small>sends the signal</small></b></span>
+    <span class="tag" data-anchor="spine"><b data-in="1" style="--d:2300ms">DENDRITIC SPINE<small>receives it</small></b></span>
+    <p class="keydots" data-in="1" style="--d:2600ms"><i style="--c:var(--amber)"></i>ACETYLCHOLINE<i style="--c:#66e6ff"></i>NOREPINEPHRINE<span>AN ILLUSTRATION</span></p>
+  </section>
+
+  <section class="scene" id="s-frith" data-scene="frith">
+    <h2 class="h-m top" data-in="0" data-words>The test: 88 young adults, one treadmill, four timings.</h2>
+    <p class="cite glass under" data-in="0" style="--d:600ms">Frith, Sng &amp; Loprinzi (2017). “Randomized controlled trial evaluating the temporal effects of high-intensity exercise on learning, short-term and long-term memory, and prospective memory.” European Journal of Neuroscience 46(10): 2557–2564. Peer-reviewed.</p>
+    <div class="lanes glass" data-in="0" style="--d:900ms">
+      <span class="mono red">WHO DID WHAT · 22 PER GROUP, RANDOMLY ASSIGNED</span>
+      <div class="lane" style="--i:0"><b>Exercise before</b><div class="tl"><i class="run">RUN 15 MIN</i><i class="rest">REST 5</i><i class="test">WORD TEST</i></div></div>
+      <div class="lane" style="--i:1"><b>Control</b><div class="tl"><i class="sit">SIT 20 MIN</i><i class="test">WORD TEST</i></div></div>
+      <div class="lane late" style="--i:2"><b>Exercise during</b><div class="tl"><i class="gap"></i><i class="both">RUN + TEST</i></div></div>
+      <div class="lane late" style="--i:3"><b>Exercise after</b><div class="tl"><i class="gap"></i><i class="test">WORD TEST</i><i class="run">RUN 15 MIN</i></div></div>
+      <p class="fine">Healthy adults, average age 21.9. The run: a treadmill, building from easy to all-out. Blocks not to scale.</p>
+    </div>
+    <div class="ravlt glass" data-in="2">
+      <span class="mono red">THE WORD TEST · RAVLT</span>
+      <ol>
+        <li><b>1</b><p>Hear 15 words, then recall them. Five rounds.</p></li>
+        <li><b>2</b><p>Hear a second list, then recall the first again.</p></li>
+        <li class="key"><b>3</b><p>20 minutes later: recall the first list. <em>Figure 3</em></p></li>
+        <li><b>4</b><p>Next day, by phone: was this word on a list, and which one?</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="scene" id="s-fig3" data-scene="fig3">
+    <h2 class="h-m top" data-in="0" data-words>Figure 3: exercise first, remember more 20 minutes later.</h2>
+    <div class="figcard f3" data-in="0" style="--d:200ms">
+      <div class="figwrap">
+        <img src="img/fig3.png" alt="Figure 3 from Frith, Sng and Loprinzi 2017: a dot plot of words recalled after a 20-minute delay for four groups: jogging before learning, control, jogging during learning, and jogging after learning. Each circle is one participant and a thick bar marks each group mean. The jogging-before group has the highest mean.">
+        <div class="hl" data-in="1" data-out="2" style="left:11%;top:90.5%;width:87.5%;height:9.5%"><span style="left:0;bottom:calc(100% + 10px)">THE FOUR GROUPS</span></div>
+        <div class="hl" data-in="2" data-out="3" style="left:.5%;top:1%;width:11.5%;height:90.5%"><span style="left:calc(100% + 12px);top:2px">WORDS RECALLED, OUT OF 15</span></div>
+        <div class="means" data-in="3" data-out="4"><i style="left:21.3%;top:30.9%;--i:0"></i><i style="left:41.6%;top:39.3%;--i:1"></i><i style="left:61.7%;top:42%;--i:2"></i><i style="left:81.9%;top:36.8%;--i:3"></i></div>
+        <svg class="gapsvg" data-in="4" viewBox="0 0 1095 921" aria-hidden="true">
+          <rect class="win" x="196" y="262" width="74" height="46" rx="10"/>
+          <line class="lvl" x1="270" y1="285" x2="770" y2="285"/>
+          <g class="drop" style="--i:0"><line x1="512" y1="291" x2="512" y2="352"/><path d="M500 344 L512 360 L524 344"/><rect x="376" y="58" width="158" height="44" rx="10"/><text x="455" y="89">P = 0.01</text></g>
+          <g class="drop" style="--i:1"><line x1="760" y1="291" x2="760" y2="377"/><path d="M748 369 L760 385 L772 369"/><rect x="590" y="58" width="172" height="44" rx="10"/><text x="676" y="89">P = 0.004</text></g>
+        </svg>
+      </div>
+      <p class="credit">Frith, Sng &amp; Loprinzi 2017, Eur J Neurosci 46(10): 2557–2564, Fig. 3.</p>
+    </div>
+    <ol class="guide g3">
+      <li data-in="1"><b>1</b><div><h3>Across: the four groups</h3><p>Exercise before learning, sitting (control), exercise during, exercise after.</p></div></li>
+      <li data-in="2"><b>2</b><div><h3>Up: words remembered</h3><p>Words from the 15-word list recalled after a 20-minute delay.</p></div></li>
+      <li data-in="3"><b>3</b><div><h3>Circles and bars</h3><p>Each circle is one person, 22 per group. Each thick bar is a group average.</p></div></li>
+      <li data-in="4"><b>4</b><div><h3>The gap</h3><p>Exercise-first beat sitting (P = 0.01) and exercise-during (P = 0.004).</p></div></li>
+    </ol>
+    <p class="takeaway t3" data-in="4" style="--d:1500ms">Exercise first: about 11 of 15 words. Sitting, or exercising during: about 9. A real edge, but a modest one.</p>
+  </section>
+
+  <section class="scene" id="s-score" data-scene="score">
+    <h2 class="h-m top" data-in="0" data-words>But on most of the tests, exercise made no difference.</h2>
+    <div class="score glass" data-in="0" style="--d:500ms">
+      <div class="srow hd"><span>MEMORY TEST</span><b>RESULT</b><u>ACROSS GROUPS</u></div>
+      <div class="srow" style="--i:0"><span>Immediate recall, first try</span><b>no difference</b><u>P = 0.44</u></div>
+      <div class="srow" style="--i:1"><span>Learning speed over five rounds</span><b>no difference</b><u>P = 0.23</u></div>
+      <div class="srow" style="--i:2"><span>Recall after a competing list</span><b>no difference</b><u>P = 0.13</u></div>
+      <div class="srow yes" style="--i:3"><span>Recall after 20 minutes <small>FIGURE 3</small></span><b>exercise-first better</b><u>P = 0.02</u></div>
+      <div class="srow" style="--i:4"><span>Next day: recognising the words</span><b>no difference</b><u>P = 0.09</u></div>
+      <div class="srow yes" style="--i:5"><span>Next day: which list was it on?</span><b>exercise-first better*</b><u>P = 0.04</u></div>
+      <div class="srow" style="--i:6"><span>Next day: calling back on time</span><b>no difference</b><u>P = 0.75</u></div>
+    </div>
+    <div class="tally" data-in="1">
+      <div class="glass"><b>2<small>of 7</small></b><p>tests where exercising <strong>first</strong> came out ahead.</p></div>
+      <div class="glass"><b>0<small>of 7</small></b><p>tests where exercising <strong>during</strong> learning beat sitting.</p></div>
+    </div>
+    <p class="scorenote" data-in="1" style="--d:500ms">* Better than the other two exercise groups only (P = 0.02 and 0.03). Exercising during learning never beat sitting.</p>
+  </section>
+
+  <section class="scene" id="s-verdict2" data-scene="verdict2">
+    <h2 class="h-m top" data-in="0" data-words>Claim 2 verdict: modest support, for one part.</h2>
+    <div class="gauge" data-in="0" style="--d:300ms;--a:-21deg">
+      <svg viewBox="0 0 520 300" aria-hidden="true">
+        <path d="M40 270 A220 220 0 0 1 146 82" fill="none" stroke="#ff6480" stroke-opacity=".45" stroke-width="26"/>
+        <path d="M154 77 A220 220 0 0 1 366 77" fill="none" stroke="#ffd166" stroke-width="26"/>
+        <path d="M374 82 A220 220 0 0 1 480 270" fill="none" stroke="#49f2a4" stroke-opacity=".45" stroke-width="26"/>
+        <g class="needle"><line x1="260" y1="270" x2="260" y2="84" stroke="#f4f1e8" stroke-width="7" stroke-linecap="round"/></g>
+        <circle cx="260" cy="270" r="15" fill="#f4f1e8"/>
+        <text x="20" y="298">NOT SUPPORTED</text><text class="mid" x="260" y="28">SUGGESTIVE</text><text x="430" y="298">SETTLED</text>
+      </svg>
+      <p class="call">Partly supported.</p>
+    </div>
+    <div class="vcards">
+      <div class="card glass" data-in="1"><span class="mono">WHAT HOLDS UP</span><p>In a randomized trial, exercising before learning improved recall 20 minutes later.</p></div>
+      <div class="card glass" data-in="1" style="--d:250ms"><span class="mono amber">WHAT LIMITS IT</span><p>88 young adults around age 22, one session, word lists only. Many comparisons with no correction, so some results could be chance.</p></div>
+      <div class="card glass" data-in="1" style="--d:500ms"><span class="mono red">WHERE THE POST OVERREACHES</span><p>Exercise during learning did not help. No neurotransmitter was measured. And the trial was a 15-minute run then 5 minutes’ rest, not a few minutes then a few hours.</p></div>
+    </div>
+    <p class="favour" data-in="1" style="--d:900ms">In the post’s favour: its advice to exercise before learning matches the one clear result.</p>
+  </section>
+
+  <section class="scene" id="s-next2" data-scene="next2">
+    <h2 class="h-m top" data-in="0" data-words>What we still don’t know, and how to find out.</h2>
+    <ul class="qs r" data-in="0" style="--d:400ms">
+      <li class="mono dim" style="padding-left:0">OPEN QUESTIONS</li>
+      <li class="q">Is a few minutes of movement enough, or does it take 15?</li>
+      <li class="q">Does the window last minutes, or hours?</li>
+      <li class="q">Do acetylcholine and norepinephrine drive it? Nobody measured them.</li>
+      <li class="q">Does it help real learning, not just word lists?</li>
+    </ul>
+    <div class="pipe glass" data-in="1">
+      <span class="mono red">A PROPOSED EXPERIMENT</span>
+      <div class="stations">
+        <div class="station" style="--i:0">
+          <svg viewBox="0 0 200 120" aria-hidden="true"><g><rect x="34" y="22" width="34" height="78" rx="6" fill="#ff6480"/><rect x="83" y="52" width="34" height="48" rx="6" fill="#ffd166"/><rect x="132" y="90" width="34" height="10" rx="5" fill="#5b6382"/></g><line x1="22" y1="102" x2="178" y2="102" stroke="#f4f1e8" stroke-opacity=".4" stroke-width="2"/></svg>
+          <h3>1 · Randomize</h3><p>3 minutes of heavy cycling, moderate cycling, or sitting.</p>
+        </div>
+        <div class="station" style="--i:1">
+          <svg viewBox="0 0 200 120" aria-hidden="true"><g fill="none" stroke="#f4f1e8" stroke-width="3"><circle cx="58" cy="60" r="30"/><circle cx="142" cy="60" r="30"/></g><path d="M58 60 L58 38 M58 60 L66 52" stroke="#ff6480" stroke-width="4" stroke-linecap="round" fill="none"/><path d="M142 60 L142 38 M142 60 L160 60" stroke="#ff6480" stroke-width="4" stroke-linecap="round" fill="none"/><path d="M142 30 A30 30 0 0 1 172 60 L142 60 Z" fill="rgba(255,100,128,.35)"/></svg>
+          <h3>2 · Wait</h3><p>Half of each group waits 5 minutes. Half waits 2 hours.</p>
+        </div>
+        <div class="station" style="--i:2">
+          <svg viewBox="0 0 200 120" aria-hidden="true"><rect x="38" y="22" width="124" height="70" rx="8" fill="rgba(255,255,255,.06)" stroke="#f4f1e8" stroke-width="3"/><g transform="translate(100 57)"><circle r="17" fill="none" stroke="#ffd166" stroke-width="7" stroke-dasharray="7 6.35"><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="7s" repeatCount="indefinite"/></circle><circle r="6" fill="#ffd166"/></g><line x1="76" y1="104" x2="124" y2="104" stroke="#f4f1e8" stroke-width="3" stroke-linecap="round"/></svg>
+          <h3>3 · Learn</h3><p>Everyone watches the same 10-minute lesson on an unfamiliar machine.</p>
+        </div>
+        <div class="station" style="--i:3">
+          <svg viewBox="0 0 200 120" aria-hidden="true"><path d="M44 26 h112 a10 10 0 0 1 10 10 v40 a10 10 0 0 1 -10 10 h-58 l-20 18 v-18 h-34 a10 10 0 0 1 -10 -10 v-40 a10 10 0 0 1 10 -10 z" fill="rgba(255,100,128,.18)" stroke="#ff6480" stroke-width="3"/><g stroke="#f4f1e8" stroke-width="4" stroke-linecap="round"><line x1="56" y1="46" x2="144" y2="46"/><line x1="56" y1="60" x2="128" y2="60"/><line x1="56" y1="74" x2="104" y2="74"/></g></svg>
+          <h3>4 · Test</h3><p>Next day: explain how the machine works, from memory.</p>
+        </div>
+      </div>
+      <p class="fine">Closer to the post: a short burst, a real lesson, and both ends of its “window.”</p>
+    </div>
+    <p class="result r" data-in="1" style="--d:2400ms"><b>What it would tell us:</b> whether a few minutes is enough, how hard it has to be, and whether the benefit lasts for hours.</p>
+  </section>
+
+  <!-- ================= CLAIM 3 · JERRY ================= -->
+  <section class="scene" id="s-c3" data-scene="c3">
+    <div class="leftcol">
+      <p class="eyebrow" data-in="0"><i class="blue">CLAIM 3</i> · JERRY</p>
+      <h2 class="h-l" data-in="0" data-words>Is willpower a muscle?</h2>
+      <div class="mcard glass b" data-in="0" style="--d:600ms"><span class="mono">THE POST SAYS</span><p>The anterior midcingulate cortex (aMCC) <b>physically grows</b> when you do things you don’t want to do.</p></div>
+      <div class="mcard glass b" data-in="0" style="--d:850ms"><span class="mono">IT ADDS</span><p>Smaller in people who avoid discomfort. Larger in athletes, and in older adults who stay mentally sharp.</p></div>
+      <div class="mcard glass b" data-in="1" style="--d:1200ms"><span class="mono">WHERE IT COMES FROM</span><p>No study is cited. The claim is retold from a conversation between Andrew Huberman and David Goggins.</p></div>
+    </div>
+    <p class="loc" data-in="0" data-out="1">WHOLE BRAIN · FRONT-LEFT VIEW</p>
+    <p class="loc" data-in="1">MIDLINE VIEW · LEFT HALF REMOVED</p>
+    <span class="tag" data-anchor="amcc"><b data-in="0" style="--d:1800ms">ANTERIOR MIDCINGULATE CORTEX</b></span>
+    <span class="tag" data-anchor="callosum"><b data-in="1" style="--d:1600ms">CORPUS CALLOSUM</b></span>
+  </section>
+
+  <section class="scene" id="s-parv" data-scene="parv">
+    <div class="leftcol">
+      <p class="eyebrow" data-in="0"><i class="blue">CLAIM 3</i> · PRIMARY RESEARCH 1 OF 2</p>
+      <h2 class="h-s" data-in="0" data-words>Two patients. One electrode. A sudden will to push on.</h2>
+      <p class="cite glass" data-in="0" style="--d:700ms">Parvizi, Rangarajan, Shirer, Desai &amp; Greicius (2013). “The will to persevere induced by electrical stimulation of the human cingulate gyrus.” Neuron 80(6): 1359–1367. Peer-reviewed.</p>
+      <div class="swap">
+        <div class="stack" data-in="0" data-out="1" style="--d:900ms">
+          <div class="mcard glass b"><span class="mono">01 · WHO</span><p><b>Two patients with epilepsy</b>, with electrodes already implanted to find the source of their seizures.</p></div>
+          <div class="mcard glass b"><span class="mono">02 · STIMULATE</span><p><b>A mild current to the aMCC</b> (2 to 8 mA), compared with sham trials at 0 mA. The patients described what they felt.</p></div>
+        </div>
+        <div class="stack" data-in="1" data-out="2">
+          <div class="mcard glass b"><span class="mono">WHAT THEY FELT · REAL STIMULATION</span><p>Both patients expected a looming challenge, and felt <b>determined to overcome it</b>.</p>
+            <p class="said">“push harder, push harder”<small>ONE PATIENT, DESCRIBING THE FEELING</small></p></div>
+          <div class="mcard glass b"><span class="mono">THE CONTROLS</span><p><b>No such response</b> in sham trials, or when other sites nearby were stimulated.</p></div>
+        </div>
+        <div class="stack" data-in="2" data-out="3">
+          <div class="mcard glass b hrc"><span class="mono">AVERAGE HEART RATE · BEATS PER MINUTE</span>
+            <svg class="hrplot" viewBox="0 0 616 180" role="img" aria-label="Average heart rate in beats per minute. Patient 1: 77 after sham trials, 86 after low current, 92 after real stimulation. Patient 2: 81 after sham trials, 90 after low current, 94 after real stimulation."><line class="gr" x1="124.0" y1="22" x2="124.0" y2="150"/><text class="tk" x="124.0" y="174">70</text><line class="gr" x1="280.0" y1="22" x2="280.0" y2="150"/><text class="tk" x="280.0" y="174">80</text><line class="gr" x1="436.0" y1="22" x2="436.0" y2="150"/><text class="tk" x="436.0" y="174">90</text><line class="gr" x1="592.0" y1="22" x2="592.0" y2="150"/><text class="tk" x="592.0" y="174">100</text><text class="rl" x="0" y="73">Patient 1</text><line class="cn" x1="233.2" y1="66" x2="467.2" y2="66" style="--len:234.0"/><g class="p" style="--k:0"><circle cx="233.2" cy="66" r="9" fill="#5b6ea8"/><text x="233.2" y="47">77</text></g><g class="p" style="--k:1"><circle cx="373.6" cy="66" r="9" fill="#6c9bff"/><text x="373.6" y="47">86</text></g><g class="p" style="--k:2"><circle cx="467.2" cy="66" r="9" fill="#c3d4ff"/><text x="467.2" y="47">92</text></g><text class="rl" x="0" y="131">Patient 2</text><line class="cn" x1="295.6" y1="124" x2="498.4" y2="124" style="--len:202.8"/><g class="p" style="--k:0"><circle cx="295.6" cy="124" r="9" fill="#5b6ea8"/><text x="295.6" y="105">81</text></g><g class="p" style="--k:1"><circle cx="436.0" cy="124" r="9" fill="#6c9bff"/><text x="436.0" y="105">90</text></g><g class="p" style="--k:2"><circle cx="498.4" cy="124" r="9" fill="#c3d4ff"/><text x="498.4" y="105">94</text></g></svg>
+            <p class="hrkey"><i style="--c:#5b6ea8"></i>Sham, 0 mA<i style="--c:#6c9bff"></i>Low current<i style="--c:#c3d4ff"></i>Real stimulation</p>
+            <p class="fine">Each row is one patient. Each dot is their average heart rate after one kind of trial.</p>
+            <p class="fine warn">Drawn by us from averages in the paper’s text. Only a few trials each, and no statistical test.</p></div>
+        </div>
+        <div class="stack" data-in="3">
+          <div class="mcard glass b"><span class="mono">03 · MAP</span><p><b>Resting-state fMRI</b> showed which regions the stimulated site is wired to.</p></div>
+          <div class="mcard glass b"><span class="mono">THE NETWORK</span><p>The site is a hub of the <b>emotional salience network</b>, wired to the frontoinsular cortex, the frontal pole and subcortical regions.</p></div>
+          <div class="mcard glass b x"><span class="mono">NOT MEASURED</span><p>The size of the aMCC, or whether it ever changes.</p></div>
+        </div>
+      </div>
+    </div>
+    <p class="loc" data-in="0" data-out="3">MIDLINE VIEW · STIMULATING THE aMCC</p>
+    <p class="loc" data-in="3">MIDLINE VIEW · WHAT THE SITE IS WIRED TO</p>
+    <span class="tag" data-anchor="amcc"><b data-in="0" style="--d:1800ms">aMCC<small>stimulation site</small></b></span>
+    <span class="tag" data-anchor="elec"><b data-in="0" data-out="3" style="--d:2100ms">DEPTH ELECTRODE</b></span>
+    <span class="tag left" data-anchor="fp"><b data-in="3" style="--d:900ms">FRONTAL POLE</b></span>
+    <span class="tag left" data-anchor="fi"><b data-in="3" style="--d:1150ms">FRONTOINSULAR CORTEX</b></span>
+    <span class="tag" data-anchor="sc"><b data-in="3" style="--d:1400ms">SUBCORTICAL REGIONS</b></span>
+  </section>
+
+  <section class="scene" id="s-sun" data-scene="sun">
+    <div class="leftcol">
+      <p class="eyebrow" data-in="0"><i class="blue">CLAIM 3</i> · PRIMARY RESEARCH 2 OF 2</p>
+      <h2 class="h-s" data-in="0" data-words>Superagers: older adults with young-adult memory.</h2>
+      <p class="cite glass" data-in="0" style="--d:700ms">Sun, Stepanovic, Andreano, Barrett, Touroutoglou &amp; Dickerson (2016). “Youthful brains in older adults: preserved neuroanatomy in the default mode and salience networks contributes to youthful memory in superaging.” Journal of Neuroscience 36(37): 9659–9668. Peer-reviewed.</p>
+      <div class="swap">
+        <div class="stack" data-in="0" data-out="1" style="--d:900ms">
+          <div class="mcard glass b"><span class="mono">01 · WHO</span>
+            <div class="grp"><b>41</b><span>young adults, 18 to 35</span><i style="--n:41;--c:#f4f1e8"></i></div>
+            <div class="grp"><b>23</b><span>typical older adults, 60 to 80</span><i style="--n:23;--c:#8f97b3"></i></div>
+            <div class="grp"><b>17</b><span>superagers, 60 to 80</span><i style="--n:17;--c:var(--blue)"></i></div></div>
+          <div class="mcard glass b"><span class="mono">02 · WHAT</span><p><b>One structural MRI scan each.</b> Cortical thickness measured across two brain networks, including the aMCC.</p></div>
+        </div>
+        <div class="stack" data-in="1">
+          <div class="mcard glass b"><span class="mono">FINDING 1 · THICKNESS</span><p>Superagers’ aMCC was <b>as thick as young adults’</b>. Typical older adults’ was thinner.</p>
+            <p class="rel"><span>YOUNG ADULTS</span><i>≈</i><span class="hi">SUPERAGERS</span><i>&gt;</i><span class="lo">TYPICAL OLDER ADULTS</span></p></div>
+          <div class="mcard glass b" data-in="2"><span class="mono">FINDING 2 · MEMORY</span><p>Across the 40 older adults, a thicker aMCC went with <b>better memory</b>: r = 0.55 on the right side (p &lt; 0.001), 0.38 on the left.</p></div>
+          <div class="mcard glass b x" data-in="2" style="--d:600ms"><span class="mono">NOT MEASURED</span><p>Persistence, effort, or tolerance of discomfort. And no one was scanned twice.</p></div>
+        </div>
+      </div>
+    </div>
+    <p class="loc" data-in="0">CLOSE-UP · THE CINGULATE GYRUS</p>
+    <span class="tag" data-anchor="amcc"><b data-in="0" style="--d:1800ms">aMCC<small>cortical thickness</small></b></span>
+  </section>
+
+  <section class="scene" id="s-leap" data-scene="leap">
+    <h2 class="h-m top" data-in="0" data-words>Two real findings. One untested leap.</h2>
+    <div class="leap">
+      <div class="lrow glass" data-in="0" style="--d:700ms"><span class="mono">PARVIZI 2013 · FUNCTION · 2 PATIENTS</span><div class="eq"><b>Stimulate the aMCC</b><i class="arr"></i><b>feel the will to persevere</b></div><u>SHOWN</u></div>
+      <div class="lrow glass" data-in="1"><span class="mono">SUN 2016 · STRUCTURE · A CORRELATION</span><div class="eq"><b>Thicker aMCC</b><i class="arr both"></i><b>better memory in old age</b></div><u>SHOWN</u></div>
+      <div class="lrow glass bad" data-in="2"><span class="mono">THE POST · CAUSE AND GROWTH</span><div class="eq"><b>Do hard things</b><i class="arr q"></i><b>the aMCC grows</b></div><u>NEVER TESTED</u></div>
+    </div>
+    <p class="leapnote" data-in="2" style="--d:900ms">The post fuses a study of function with a study of structure into a cause that neither one tested.</p>
+    <p class="loc" data-in="0">MIDLINE VIEW</p>
+  </section>
+
+  <section class="scene" id="s-verdict3" data-scene="verdict3">
+    <h2 class="h-m top" data-in="0" data-words>Claim 3 verdict: overstated, not refuted.</h2>
+    <div class="gauge" data-in="0" style="--d:300ms;--a:-40deg">
+      <svg viewBox="0 0 520 300" aria-hidden="true">
+        <path d="M40 270 A220 220 0 0 1 146 82" fill="none" stroke="#ff6480" stroke-opacity=".45" stroke-width="26"/>
+        <path d="M154 77 A220 220 0 0 1 366 77" fill="none" stroke="#ffd166" stroke-width="26"/>
+        <path d="M374 82 A220 220 0 0 1 480 270" fill="none" stroke="#49f2a4" stroke-opacity=".45" stroke-width="26"/>
+        <g class="needle"><line x1="260" y1="270" x2="260" y2="84" stroke="#f4f1e8" stroke-width="7" stroke-linecap="round"/></g>
+        <circle cx="260" cy="270" r="15" fill="#f4f1e8"/>
+        <text x="20" y="298">NOT SUPPORTED</text><text class="mid" x="260" y="28">SUGGESTIVE</text><text x="430" y="298">SETTLED</text>
+      </svg>
+      <p class="call">Overstated. Never tested.</p>
+    </div>
+    <div class="vcards">
+      <div class="card glass" data-in="1"><span class="mono">WHAT HOLDS UP</span><p>The aMCC is tied to perseverance, and older adults with excellent memory keep a thicker one.</p></div>
+      <div class="card glass" data-in="1" style="--d:250ms"><span class="mono amber">WHAT LIMITS IT</span><p>Parvizi: two patients, both with epilepsy, and current spreads beyond the aMCC. Sun: one scan per person, so it cannot show growth or cause.</p></div>
+      <div class="card glass" data-in="1" style="--d:500ms"><span class="mono red">WHERE THE POST OVERREACHES</span><p>Nobody measured persistence, discomfort or growth. A finding that the aMCC thins less with age became a claim that effort makes it grow.</p></div>
+    </div>
+    <p class="favour" data-in="1" style="--d:900ms">In the post’s favour: nothing here contradicts it. It simply has not been tested.</p>
+  </section>
+
+  <section class="scene" id="s-next3" data-scene="next3">
+    <h2 class="h-m top" data-in="0" data-words>What we still don’t know, and how to find out.</h2>
+    <ul class="qs b" data-in="0" style="--d:400ms">
+      <li class="mono dim" style="padding-left:0">OPEN QUESTIONS</li>
+      <li class="q">Does persistence change the aMCC at all?</li>
+      <li class="q">Are the differences innate, or can training change them?</li>
+      <li class="q">Does a thicker aMCC cause better memory, or just go with it?</li>
+      <li class="q">Were superagers always this way?</li>
+    </ul>
+    <div class="pipe glass" data-in="1">
+      <span class="mono blue">A PROPOSED EXPERIMENT</span>
+      <div class="stations">
+        <div class="station" style="--i:0">
+          <svg viewBox="0 0 200 120" aria-hidden="true"><path d="M40 74 C34 40 70 20 108 22 C150 24 172 48 164 74 C158 92 130 96 100 94 C70 96 46 92 40 74 Z" fill="rgba(108,155,255,.12)" stroke="#f4f1e8" stroke-width="3"/><path d="M62 70 C70 48 110 40 140 56" fill="none" stroke="#f4f1e8" stroke-opacity=".5" stroke-width="3"/><circle cx="84" cy="50" r="8" fill="#6c9bff"><animate attributeName="opacity" values="1;.4;1" dur="2s" repeatCount="indefinite"/></circle></svg>
+          <h3>1 · Scan</h3><p>MRI healthy adults: aMCC thickness. Test persistence on a hard task.</p>
+        </div>
+        <div class="station" style="--i:1">
+          <svg viewBox="0 0 200 120" aria-hidden="true"><g fill="#6c9bff"><circle cx="40" cy="40" r="10"/><circle cx="80" cy="40" r="10"/><circle cx="120" cy="40" r="10"/><circle cx="160" cy="40" r="10"/></g><g fill="none" stroke="#f4f1e8" stroke-width="3"><circle cx="40" cy="82" r="10"/><circle cx="80" cy="82" r="10"/><circle cx="120" cy="82" r="10"/><circle cx="160" cy="82" r="10"/></g></svg>
+          <h3>2 · Randomize</h3><p>Weeks of deliberately hard, unwanted tasks, or equally long easy ones.</p>
+        </div>
+        <div class="station" style="--i:2">
+          <svg viewBox="0 0 200 120" aria-hidden="true"><path d="M40 74 C34 40 70 20 108 22 C150 24 172 48 164 74 C158 92 130 96 100 94 C70 96 46 92 40 74 Z" fill="rgba(108,155,255,.12)" stroke="#f4f1e8" stroke-width="3"/><path d="M62 70 C70 48 110 40 140 56" fill="none" stroke="#f4f1e8" stroke-opacity=".5" stroke-width="3"/><circle cx="84" cy="50" r="8" fill="none" stroke="#6c9bff" stroke-width="3" stroke-dasharray="4 4"><animate attributeName="r" values="8;13;8" dur="2.4s" repeatCount="indefinite"/></circle><text x="100" y="114" text-anchor="middle" font-family="Geist Mono,monospace" font-size="13" fill="#a9b1c7" letter-spacing="1.5">WEEKS LATER</text></svg>
+          <h3>3 · Rescan</h3><p>The same MRI and the same persistence test, afterwards.</p>
+        </div>
+        <div class="station" style="--i:3">
+          <svg viewBox="0 0 200 120" aria-hidden="true"><line x1="24" y1="100" x2="176" y2="100" stroke="#f4f1e8" stroke-opacity=".4" stroke-width="2"/><rect x="40" y="56" width="22" height="44" rx="4" fill="#5b6382"/><rect x="68" y="30" width="22" height="70" rx="4" fill="#6c9bff"/><rect x="112" y="56" width="22" height="44" rx="4" fill="#5b6382"/><rect x="140" y="54" width="22" height="46" rx="4" fill="none" stroke="#f4f1e8" stroke-width="3"/><text x="65" y="20" text-anchor="middle" font-family="Geist Mono,monospace" font-size="13" fill="#a9b1c7">?</text></svg>
+          <h3>4 · Compare</h3><p>Did the aMCC thicken, and persistence rise, only in the hard-task group?</p>
+        </div>
+      </div>
+      <p class="fine">A before-and-after design is what both existing studies lack.</p>
+    </div>
+    <p class="result b" data-in="1" style="--d:2400ms"><b>If only the hard-task group changes:</b> the first direct evidence for the growth claim. If neither does, the “muscle” idea fails its first real test.</p>
+  </section>
+
+  <section class="scene" id="s-verdict" data-scene="verdict">
+    <p class="eyebrow" data-in="0">OVERALL</p>
+    <h2 class="h-xl" data-in="0" data-words>A compelling story, missing its citations.</h2>
+    <div class="vrows">
+      <div class="vrow" style="--c:var(--green);--d:700ms" data-in="0"><i></i><span>New neurons in the adult hippocampus</span><b>Suggestive, but overstated</b></div>
+      <div class="vrow" style="--c:var(--red);--d:900ms" data-in="0"><i></i><span>Exercise before or during learning</span><b>Modest support, for one part</b></div>
+      <div class="vrow" style="--c:var(--blue);--d:1100ms" data-in="0"><i></i><span>Willpower grows the midcingulate cortex</span><b>Overstated, never tested</b></div>
+    </div>
+    <p class="closing" data-in="0" style="--d:1500ms">The science is more careful than the headline.</p>
+  </section>
+
+  <section class="scene" id="s-end" data-scene="end">
+    <h1 data-in="0" data-words style="--d:1800ms">Questions?</h1>
+    <div class="refs glass" data-in="0" style="--d:2200ms">
+      <span class="mono dim">REFERENCES</span>
+      <p>alexei (@alexeixbt) (2026). “Neuroplasticity: How Repetition Quietly Decides Who You Become.” X Article, Aug 8.</p>
+      <p>Knoth R, Singec I, Ditter M, et al. (2010). “Murine features of neurogenesis in the human hippocampus across the lifespan from 0 to 100 years.” PLOS ONE 5(1): e8809.</p>
+      <p>Frith E, Sng E, Loprinzi PD (2017). “Randomized controlled trial evaluating the temporal effects of high-intensity exercise on learning, short-term and long-term memory, and prospective memory.” Eur J Neurosci 46(10): 2557–2564.</p>
+      <p>Parvizi J, Rangarajan V, Shirer WR, Desai N, Greicius MD (2013). “The will to persevere induced by electrical stimulation of the human cingulate gyrus.” Neuron 80(6): 1359–1367.</p>
+      <p>Sun FW, Stepanovic MR, Andreano J, et al. (2016). “Youthful brains in older adults.” J Neurosci 36(37): 9659–9668.</p>
+    </div>
+  </section>
+</main>
+
+<div id="bar"></div>
+<div id="count"></div>
+<div id="hint">CLICK OR PRESS → TO ADVANCE · ← BACK · N NOTES · F FULL SCREEN</div>
+<aside id="notes" aria-live="polite"></aside>
+
+<script type="module" src="js/app.js"></script>
+</body>
+</html>
