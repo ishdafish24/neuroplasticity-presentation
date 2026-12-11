@@ -39,7 +39,7 @@ const NOTES = {
   hippo: 'ISHAAN. The post says new neurons keep being born in the adult hippocampus. If so, it happens here, in the dentate gyrus.',
   paper: 'ISHAAN. Knoth and colleagues studied hippocampus tissue from 54 people after death, aged zero to 100, stained for doublecortin, or DCX: a protein made by newly developing neurons.',
   fig9: 'ISHAAN. This is Figure 9. (Click.) Across is age, one day to 94 years. Up is the density of DCX cells. Both are log scales. (Click.) Each diamond is one person. (Click.) The line falls steadily, r of minus 0.95: hundreds per square millimetre in newborns, single digits in older adults. The authors conclude DCX cells decline exponentially with age, but that their data cannot prove or disprove neurogenesis.',
-  fig7: 'ISHAAN. Figure 7H: one cell from a 100-year-old, with DCX plus two other markers of a maturing neuron. (Click.) The catch: DCX alongside markers of actual cell division was not found past age 65.',
+  fig7: 'ISHAAN. Figure 7H: one cell from a 100-year-old, with DCX plus two other markers of a maturing neuron. (Click.) But DCX alongside markers of actual cell division was not found past age 65.',
   verdict1: 'ISHAAN. So: suggestive, not settled. The markers are in the hippocampus at every age, as the post says. But a marker is indirect evidence, and the authors are more cautious than “research shows it continues.”',
   next: 'ISHAAN. The open question: are an old adult’s DCX cells newly born, or have they lingered for years? (Click.) My experiment: give young and old rodents one dose of BrdU, which tags only cells dividing that day, then track how long those cells stay DCX-positive. Over to Chris.',
   c2: 'CHRIS. The post says exercising before or during learning helps you retain more, by releasing acetylcholine and norepinephrine from these nuclei. No study is cited, so I found one that tested the timing.',
@@ -54,7 +54,7 @@ const NOTES = {
   leap: 'JERRY. So one study shows function, the other a correlation with structure. (Click.) The post’s claim, that doing hard things makes the aMCC grow, is a third thing neither study tested.',
   verdict3: 'JERRY. So: overstated, not refuted. The aMCC is tied to perseverance. But two patients and one-time scans cannot show growth, or cause.',
   next3: 'JERRY. The open question: does effort change the aMCC at all? (Click.) An experiment: scan adults, randomly assign weeks of hard or easy tasks, then rescan. If only the hard-task group’s aMCC thickens, that is the first direct evidence. (This experiment is a suggested draft. Jerry, swap in your own if you prefer.)',
-  verdict: 'Overall: a compelling story with no citations. New neurons: suggestive, but overstated. Exercise: modest support, for one part. Willpower: never tested. Each time, the science is more careful than the headline.',
+  verdict: 'Overall: a compelling story with no citations. New neurons: suggestive, but overstated. Exercise: modest support, for one part. Willpower: never tested. In all three cases, the studies claim less than the post does.',
   end: 'Thank you. Questions? LIKELY QUESTIONS. Ishaan, why rodents if the claim is about humans? BrdU cannot be given to healthy people, so the experiment tests whether the marker the human data rely on really means a new neuron. Ishaan, did the authors say neurogenesis declines? They say DCX cells decline exponentially with age, and that their data alone cannot prove or disprove neurogenesis. Chris, did the study measure acetylcholine or norepinephrine? No. No neurotransmitter was measured, and exercising during learning did not help. Jerry, is the willpower claim false? Not shown false, just untested: one study is about function in two patients, the other is a one-time scan.',
 };
 
@@ -127,7 +127,8 @@ function worldParams(i) {
     case 'claims': return { brain: 0.7, spin: 0.7, h1: 1.4, h2: 1.4, am: 1.5, nb: 1.5, med: 0.12 };
     case 'hippo': return { sec: 1 };
     case 'paper': return { sec: 1, dcx: 1 };
-    case 'fig9': case 'fig7': case 'verdict1': case 'next': return { sec: 1, dcx: 1 };
+    case 'fig9': case 'fig7': return { sec: 1, dcx: 1 };
+    case 'verdict1': case 'next': return { sec: 0.5, dcx: 0.45 };
     // claim 2: the two sources of the neuromodulators, then (for the trial) one synapse bathed in them
     case 'c2': return { brain: 0.72, spin: 0.3, nb: 2.2, med: 0.06 };
     case 'frith': return { syn: 0.7, mod: 0.75 };
@@ -207,7 +208,7 @@ function go(i, instant) {
   bar.style.width = (i / (BEATS.length - 1) * 100) + '%';
   count.textContent = String(i + 1).padStart(2, '0') + ' / ' + BEATS.length;
   hint.classList.toggle('hide', i > 1);
-  notes.innerHTML = '<b>SPEAKER NOTES · ' + (scene === 'end' ? 'QUESTIONS BY ' : 'START THIS SLIDE BY ') + fmtClock(DUE[scene] || 0) + ' · N TO HIDE</b>' + (NOTES[scene] || '');
+  notes.innerHTML = '<b>Speaker notes · ' + (scene === 'end' ? 'questions by ' : 'start this slide by ') + fmtClock(DUE[scene] || 0) + ' · N to hide</b>' + (NOTES[scene] || '');
   const name = step ? scene + '-' + (step + 1) : scene;
   if (location.hash !== '#' + name) { try { location.replace('#' + name); } catch (e) { /* hash routing unavailable */ } }
 }
