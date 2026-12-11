@@ -32,30 +32,30 @@ const BEATS = [
 const ORDER = ['post', 'title', 'source', 'claims', 'hippo', 'paper', 'fig9', 'fig7', 'verdict1', 'next', 'c2', 'frith', 'fig3', 'score', 'verdict2', 'next2', 'c3', 'parv', 'sun', 'leap', 'verdict3', 'next3', 'verdict', 'end'];
 
 const NOTES = {
-  post: 'Our media source is a social media post: an article on X with 7.6 million views. It makes big claims about the brain, and cites nothing.',
-  title: 'Its big idea: repetition physically rewires your brain. We each tested one of its claims against primary research.',
+  post: 'Our media source is an article posted on X, with 7.6 million views. It makes big claims about the brain and cites nothing.',
+  title: 'Its big idea is that repetition physically rewires your brain. We each tested one of its claims against primary research.',
   source: 'The author, “alexei,” lists no scientific credentials, and the post links no studies. (Click.) So we rated its reliability as low.',
   claims: 'Ishaan: adults keep making new neurons in the hippocampus. Chris: exercising before or during learning boosts retention. Jerry: doing hard things grows a willpower region. Ishaan first.',
   hippo: 'ISHAAN. The post says new neurons keep being born in the adult hippocampus. If so, it happens here, in the dentate gyrus.',
-  paper: 'ISHAAN. Knoth and colleagues studied hippocampus tissue from 54 people after death, aged zero to 100, stained for doublecortin, or DCX: a protein made by newly developing neurons.',
-  fig9: 'ISHAAN. This is Figure 9. (Click.) Across is age, one day to 94 years. Up is the density of DCX cells. Both are log scales. (Click.) Each diamond is one person. (Click.) The line falls steadily, r of minus 0.95: hundreds per square millimetre in newborns, single digits in older adults. The authors conclude DCX cells decline exponentially with age, but that their data cannot prove or disprove neurogenesis.',
+  paper: 'ISHAAN. Knoth and colleagues studied hippocampus tissue from 54 people after death, aged zero to 100, stained for doublecortin, or DCX, a protein that newly developing neurons make.',
+  fig9: 'ISHAAN. This is Figure 9. (Click.) Across is age, one day to 94 years. Up is the density of DCX cells. Both are log scales. (Click.) Each diamond is one person. (Click.) The line falls steadily, r of minus 0.95, from hundreds per square millimetre in newborns to single digits in older adults. The authors conclude DCX cells decline exponentially with age, but that their data cannot prove or disprove neurogenesis.',
   fig7: 'ISHAAN. Figure 7H: one cell from a 100-year-old, with DCX plus two other markers of a maturing neuron. (Click.) But DCX alongside markers of actual cell division was not found past age 65.',
-  verdict1: 'ISHAAN. So: suggestive, not settled. The markers are in the hippocampus at every age, as the post says. But a marker is indirect evidence, and the authors are more cautious than “research shows it continues.”',
+  verdict1: 'ISHAAN. So, suggestive but overstated. The markers are in the hippocampus at every age, as the post says. But a marker is indirect evidence, and the authors are more careful than “research shows it continues.”',
   next: 'ISHAAN. The open question: are an old adult’s DCX cells newly born, or have they lingered for years? (Click.) My experiment: give young and old rodents one dose of BrdU, which tags only cells dividing that day, then track how long those cells stay DCX-positive. Over to Chris.',
   c2: 'CHRIS. The post says exercising before or during learning helps you retain more, by releasing acetylcholine and norepinephrine from these nuclei. No study is cited, so I found one that tested the timing.',
   frith: 'CHRIS. Frith and colleagues randomly assigned 88 young adults to four groups: run then learn, sit then learn, run while learning, or learn then run. (Click.) Everyone took the same 15-word memory test, including recall after a 20-minute delay.',
-  fig3: 'CHRIS. That delayed recall is Figure 3. (Click.) Across are the four groups. Up is words recalled, out of 15. (Click.) Each circle is one person, each bar a group average. (Click.) Exercise-first averaged about 11 words, against about 9 for sitting or exercising during: a significant but modest gap. The authors conclude that exercise before learning, not during or after, enhanced long-term memory.',
+  fig3: 'CHRIS. That delayed recall is Figure 3. (Click.) Across are the four groups. Up is words recalled, out of 15. (Click.) Each circle is one person, each bar a group average. (Click.) Exercise-first averaged about 11 words, against about 9 for sitting or exercising during. The gap is significant but modest. The authors conclude that exercise before learning, not during or after, improved long-term memory.',
   score: 'CHRIS. But that is the best case. Of seven memory tests, exercising first came out ahead on two, and exercising during learning never beat sitting.',
-  verdict2: 'CHRIS. So: modest support, for one part. Exercising first helped in a randomized trial. But it was one session of word lists, the “during learning” half failed, and no neurotransmitter was measured.',
+  verdict2: 'CHRIS. So, partly supported. Exercising first helped in a randomized trial. But it was one session of word lists, the “during learning” half failed, and no neurotransmitter was measured.',
   next2: 'CHRIS. We still do not know whether a few minutes is enough, or how long any window lasts. (Click.) My experiment: three minutes of cycling or sitting, then a real lesson five minutes or two hours later, tested the next day. Over to Jerry.',
   c3: 'JERRY. The post says the anterior midcingulate cortex, the aMCC, physically grows when you do things you do not want to do. (Click.) It sits here, on the inner surface of the brain. No study is cited.',
   parv: 'JERRY. Parvizi and colleagues stimulated the aMCC in two epilepsy patients with implanted electrodes. (Click.) Both felt a challenge coming and a determination to overcome it. The authors conclude the aMCC evokes a “will to persevere.” But nobody measured its size.',
-  sun: 'JERRY. Sun and colleagues scanned 17 superagers: older adults with young-adult memory. (Click.) Their aMCC was as thick as young adults’, and a thicker aMCC went with better memory. But each person was scanned once, and persistence was never measured.',
+  sun: 'JERRY. Sun and colleagues scanned 17 superagers, older adults with young-adult memory. (Click.) Their aMCC was as thick as young adults’, and a thicker aMCC went with better memory. But each person was scanned once, and persistence was never measured.',
   leap: 'JERRY. So one study shows function, the other a correlation with structure. (Click.) The post’s claim, that doing hard things makes the aMCC grow, is a third thing neither study tested.',
-  verdict3: 'JERRY. So: overstated, not refuted. The aMCC is tied to perseverance. But two patients and one-time scans cannot show growth, or cause.',
+  verdict3: 'JERRY. So, overstated and untested. The aMCC is tied to perseverance. But two patients and one-time scans cannot show growth, or cause.',
   next3: 'JERRY. The open question: does effort change the aMCC at all? (Click.) An experiment: scan adults, randomly assign weeks of hard or easy tasks, then rescan. If only the hard-task group’s aMCC thickens, that is the first direct evidence. (This experiment is a suggested draft. Jerry, swap in your own if you prefer.)',
-  verdict: 'Overall: a compelling story with no citations. New neurons: suggestive, but overstated. Exercise: modest support, for one part. Willpower: never tested. In all three cases, the studies claim less than the post does.',
-  end: 'Thank you. Questions? LIKELY QUESTIONS. Ishaan, why rodents if the claim is about humans? BrdU cannot be given to healthy people, so the experiment tests whether the marker the human data rely on really means a new neuron. Ishaan, did the authors say neurogenesis declines? They say DCX cells decline exponentially with age, and that their data alone cannot prove or disprove neurogenesis. Chris, did the study measure acetylcholine or norepinephrine? No. No neurotransmitter was measured, and exercising during learning did not help. Jerry, is the willpower claim false? Not shown false, just untested: one study is about function in two patients, the other is a one-time scan.',
+  verdict: 'Overall, a compelling story with no citations. New neurons: suggestive, but overstated. Exercise: partly supported. Willpower: overstated and untested. In all three cases, the studies claim less than the post does.',
+  end: 'Thank you. Questions? LIKELY QUESTIONS. Ishaan, why rodents if the claim is about humans? BrdU cannot be given to healthy people, so the experiment tests whether the marker the human data rely on really means a new neuron. Ishaan, did the authors say neurogenesis declines? They say DCX cells decline exponentially with age, and that their data alone cannot prove or disprove neurogenesis. Chris, did the study measure acetylcholine or norepinephrine? No. No neurotransmitter was measured, and exercising during learning did not help. Jerry, is the willpower claim false? It is untested, not shown false. One study is about function in two patients, and the other is a one-time scan.',
 };
 
 // Pacing: where the talk should be when each slide starts, for a 6-minute limit (questions start by 5:45).
@@ -208,7 +208,7 @@ function go(i, instant) {
   bar.style.width = (i / (BEATS.length - 1) * 100) + '%';
   count.textContent = String(i + 1).padStart(2, '0') + ' / ' + BEATS.length;
   hint.classList.toggle('hide', i > 1);
-  notes.innerHTML = '<b>Speaker notes · ' + (scene === 'end' ? 'questions by ' : 'start this slide by ') + fmtClock(DUE[scene] || 0) + ' · N to hide</b>' + (NOTES[scene] || '');
+  notes.innerHTML = '<b>' + (scene === 'end' ? 'Questions by ' : 'Start this slide by ') + fmtClock(DUE[scene] || 0) + '. N hides notes.</b>' + (NOTES[scene] || '');
   const name = step ? scene + '-' + (step + 1) : scene;
   if (location.hash !== '#' + name) { try { location.replace('#' + name); } catch (e) { /* hash routing unavailable */ } }
 }
