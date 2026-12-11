@@ -208,7 +208,7 @@ function go(i, instant) {
   bar.style.width = (i / (BEATS.length - 1) * 100) + '%';
   count.textContent = String(i + 1).padStart(2, '0') + ' / ' + BEATS.length;
   hint.classList.toggle('hide', i > 1);
-  notes.innerHTML = '<b>' + (scene === 'end' ? 'Questions by ' : 'Start this slide by ') + fmtClock(DUE[scene] || 0) + ' · N to hide</b>' + (NOTES[scene] || '');
+  notes.innerHTML = '<b>' + (scene === 'end' ? 'Questions by ' : 'Start this slide by ') + fmtClock(DUE[scene] || 0) + '. N hides notes.</b>' + (NOTES[scene] || '');
   const name = step ? scene + '-' + (step + 1) : scene;
   if (location.hash !== '#' + name) { try { location.replace('#' + name); } catch (e) { /* hash routing unavailable */ } }
 }
