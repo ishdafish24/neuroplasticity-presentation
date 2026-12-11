@@ -35,7 +35,6 @@ html,body{height:100%;overflow:hidden;background:var(--ground);color:var(--ink);
   transition:transform 1.6s cubic-bezier(.55,0,.25,1),opacity .6s linear 1s;font-family:Arial,Helvetica,sans-serif}
 #paper.gone{transform:translate3d(6%,30%,-2600px) rotateX(68deg) rotateZ(-14deg);opacity:0}
 .paper-inner{position:absolute;left:50%;top:50%;width:1600px;height:900px;transform:translate(-50%,-50%) scale(var(--s,1));display:flex;flex-direction:column;justify-content:center;align-items:center;gap:30px}
-.p-kicker{font-size:24px;color:#536471}
 .post{width:980px;background:#fff;border:1px solid #cfd9de;border-radius:18px;padding:40px 46px;display:flex;flex-direction:column;gap:24px}
 .post header{display:flex;align-items:center;gap:16px;font-size:22px;color:#536471}
 .post header b{display:block;color:#0f1419;font-size:24px}
@@ -98,8 +97,7 @@ p{font-size:26px;line-height:1.4}
 /* ---------- the source ---------- */
 #s-source{display:grid;grid-template-columns:860px 1fr;column-gap:70px;align-content:center}
 #s-source .left{display:flex;flex-direction:column;gap:28px}
-.fact{display:grid;grid-template-columns:120px 1fr;gap:18px;align-items:baseline;border-top:1.5px solid var(--rule-2);padding-top:20px}
-.fact .mono{color:var(--stain);font-size:20px}
+.fact{border-top:1.5px solid var(--rule-2);padding-top:20px}
 #s-source .right{display:flex;flex-direction:column;gap:22px;justify-content:center}
 .stat{padding:22px 32px 24px}
 .stat b{display:block;font-family:var(--display);font-stretch:112%;font-weight:800;font-size:112px;line-height:1;letter-spacing:-.03em;font-variant-numeric:tabular-nums}
@@ -108,7 +106,6 @@ p{font-size:26px;line-height:1.4}
   border:6px solid var(--no);border-radius:8px;padding:12px 26px;background:rgba(255,255,255,.72);text-shadow:none}
 .stamp[data-in]{transform:rotate(-8deg) scale(1.9);transition:opacity .16s ease,transform .32s cubic-bezier(.5,1.6,.5,1)}
 .stamp[data-in].on{transform:rotate(-8deg) scale(1)}
-.after-stamp{position:absolute;left:90px;bottom:84px;font-size:28px}
 
 /* ---------- the three claims ---------- */
 #s-claims{display:block}
@@ -128,8 +125,6 @@ p{font-size:26px;line-height:1.4}
   border:1px solid var(--rule-2);border-radius:4px;padding:7px 12px 8px;box-shadow:0 6px 14px -8px rgba(24,22,43,.35);text-shadow:none}
 .tag.left b{left:auto;right:22px}
 .tag b small{display:block;font-weight:400;font-size:18px;color:var(--ink-2);margin-top:2px}
-.loc{position:absolute;right:90px;top:64px;display:flex;align-items:center;gap:10px;font-weight:700;font-size:19px;letter-spacing:.01em;color:var(--ink-2)}
-.loc::before{content:'';width:12px;height:12px;border-radius:2px;background:var(--stain)}
 .legend{position:absolute;left:90px;bottom:70px;width:460px;padding:20px 24px;display:flex;flex-direction:column;gap:8px}
 .legend p{font-size:24px}
 
@@ -218,13 +213,11 @@ p{font-size:26px;line-height:1.4}
 .gauge.on .needle{transform:rotate(var(--a,-6deg))}
 .gauge text{font-family:var(--body);font-weight:700;font-size:16px;letter-spacing:.02em;fill:var(--ink-2)}
 .gauge text.mid{text-anchor:middle}
-.gauge .call{text-align:center;font-family:var(--display);font-stretch:112%;font-weight:800;font-size:36px;margin-top:28px;color:var(--ink)}
 .vcards{position:absolute;left:760px;top:170px;width:750px;display:flex;flex-direction:column;gap:16px}
 .card{padding:20px 26px;display:flex;flex-direction:column;gap:6px}
 .vcards .card .mono{color:var(--mgreen)} .vcards .card .mono.amber{color:var(--dab)} .vcards .card .mono.red{color:var(--no)}
 .vcards .card .mono::before{content:'';display:inline-block;width:12px;height:12px;border-radius:2px;background:currentColor;margin-right:10px;vertical-align:0}
 .vcards .card p{font-size:24px}
-.favour{position:absolute;left:90px;bottom:70px;width:620px;font-size:24px;color:var(--ink-2)}
 
 /* ---------- open questions and the proposed experiment ---------- */
 .qs{position:absolute;left:90px;top:170px;width:470px;display:flex;flex-direction:column;gap:18px}
@@ -309,11 +302,6 @@ p{font-size:26px;line-height:1.4}
 .grp b{font-family:var(--display);font-weight:800;font-size:23px}
 .grp span{font-size:21px;color:var(--ink-2)}
 .grp i{grid-column:1/-1;height:10px;width:calc(var(--n) * 13px);background:radial-gradient(circle at 5px 5px,var(--c) 4px,transparent 4.6px) 0 0/13px 10px repeat-x;margin:3px 0 7px}
-.mcard p.rel{display:flex;align-items:center;gap:10px;margin-top:8px;font-weight:700;font-size:17px;letter-spacing:.01em}
-.rel span{padding:7px 10px;border-radius:4px;border:1px solid var(--rule-2);color:var(--ink);white-space:nowrap}
-.rel span.hi{border-color:var(--stain);background:var(--stain-t);color:var(--stain)} .rel span.lo{color:var(--ink-2)}
-.rel i{font-style:normal;font-family:var(--display);font-weight:800;font-size:22px;color:var(--ink)}
-.mcard p.rel + p{margin-top:8px}
 .leap{position:absolute;left:90px;top:165px;width:960px;display:flex;flex-direction:column;gap:18px}
 .lrow{position:relative;padding:18px 24px 20px;display:flex;flex-direction:column;gap:10px}
 .lrow .mono{font-size:18px;color:var(--stain)}
@@ -328,7 +316,6 @@ p{font-size:26px;line-height:1.4}
 .lrow.bad{border:2px dashed var(--no);background:var(--no-t)}
 .lrow.bad .mono{color:var(--no)}
 .lrow.bad u{background:var(--no)}
-.leapnote{position:absolute;left:90px;top:580px;width:960px;font-family:var(--display);font-stretch:106%;font-weight:600;font-size:32px;line-height:1.28}
 
 /* ---------- overall verdict and close ---------- */
 #s-verdict{display:flex;flex-direction:column;justify-content:center;gap:34px}
