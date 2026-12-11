@@ -438,3 +438,25 @@ p{font-size:26px;line-height:1.38}
 .rel span.hi{border-color:var(--blue);background:rgba(108,155,255,.16)} .rel span.lo{color:var(--dim)}
 .rel i{font-style:normal;font-family:var(--display);font-size:20px;color:var(--ink)}
 .figcard[data-in]{transition-delay:var(--d,0ms)}
+
+/* ---------- six-minute version: fewer clicks, the authors' conclusion beside each figure ---------- */
+.hl.on{transition-delay:var(--d,0ms)}
+.guide li.off{transition-delay:0ms}
+#s-fig9 .trend.on line{transition-delay:.3s}
+.fin{position:absolute;left:940px;top:150px;width:570px;display:flex;flex-direction:column;gap:16px}
+.fin.f3{left:890px;width:620px}
+.fin[data-in]{transform:none;filter:none}
+.fin > *{opacity:0;transform:translateY(26px);filter:blur(8px);transition:opacity .6s ease,transform .9s var(--ease),filter .6s ease;transition-delay:calc(var(--i) * 650ms + 500ms)}
+.fin.on > *{opacity:1;transform:none;filter:none}
+.fcard{padding:20px 26px 22px;display:flex;flex-direction:column;gap:8px}
+.fcard .mono{font-size:16px;color:var(--green)} .fcard .mono.amber{color:var(--amber)}
+.fcard p{font-size:25px;line-height:1.36;color:#eef0f6}
+.fin .takeaway{position:static;width:auto;font-size:25px}
+.mcard p.rel + p{margin-top:8px}
+#s-fig7 .pans.on .pan{transition-delay:calc(var(--i) * 350ms + 1300ms)}
+/* scoreboard: the two wins are marked as soon as their rows land */
+.on .srow.yes{background:rgba(73,242,164,.1);box-shadow:-30px 0 0 rgba(73,242,164,.1),30px 0 0 rgba(73,242,164,.1)}
+/* talk timer, beside the slide counter */
+#clock{position:fixed;right:122px;bottom:16px;font-family:var(--mono);font-size:14px;letter-spacing:.1em;color:var(--dim);z-index:6;transition:color .4s}
+#clock.hide{display:none}
+#clock.warn{color:var(--amber)} #clock.over{color:var(--red)}

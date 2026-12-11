@@ -11,7 +11,7 @@ A 3D, click-through presentation for a biology group project: a fact-check of th
 
 ## Presenting
 
-Click, Space or → to advance · ← to go back · N for speaker notes · F for full screen.
+Click, Space or → to advance · ← to go back · N for speaker notes · T to show or hide the talk timer · F for full screen.
 
 ## Image Sources
 
